@@ -1,0 +1,24 @@
+/* Hide scrollbar by default, show on hover */
+.hide-scrollbar-on-hover {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+.hide-scrollbar-on-hover::-webkit-scrollbar {
+  height: 0; /* hide scrollbar */
+}
+
+.hide-scrollbar-on-hover:hover::-webkit-scrollbar {
+  height: 6px; /* show on hover */
+}
+
+.hide-scrollbar-on-hover:hover::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 3px;
+}
+
+.hide-scrollbar-on-hover:hover {
+  -ms-overflow-style: auto;
+  scrollbar-width: thin;
+}
+
